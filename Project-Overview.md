@@ -40,11 +40,11 @@ To build an embedded Linux audio application using a Raspberry Pi. The system re
 
 ## 9. Source Code Organization
 * **Repository A (Buildroot Hub):** [Link to Hanooshram's Repo](https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka). Contains the Project Overview Wiki, Agile Board, and Buildroot configuration files.
-* **Repository B (Source Code):** [Link to Madhav's Repo](https://github.com/cu-ecen-aeld/final-project-madhavsanj). Contains the C/C++ source code for the audio service and control client.
+* **Repository B (Source Code):** [Link to Madhav's Repo](https://github.com/cu-ecen-aeld/final-project-madhavsanj). Contains the source code for the audio service and control client.
 
 ## 10. Team Members and Roles
 * **Madhav Appanaboyina**: Audio DSP & Hardware Layer. Handles ALSA integration, WAV parsing, SoundTouch integration, and the audio playback thread.
 * **Hanooshram Venkateswaran**: Systems Layer. Handles daemonization, socket architecture, multithreading synchronization, and Buildroot packaging.
 
 ## 11. Project Schedule
-* [Link to the shared Schedule Page]
+* [Link to the shared Schedule Page](https://github.com/users/Hanooshram-Venka/projects/1)
