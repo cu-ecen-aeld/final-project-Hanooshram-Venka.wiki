@@ -3,11 +3,12 @@
 ## 1. Project Goals and Motivation
 To build an embedded Linux audio application using a Raspberry Pi. The system reads local WAV files and performs low-latency digital signal processing (DSP) during playback, allowing musicians to alter pitch, tempo, and loop points in real-time.
 
-### System Architecture Diagram
 
 
 ## 2. Target Build System
 * **Buildroot:** Generates the custom OS image, cross-compiles applications, and packages audio subsystems.
+
+### System Architecture Diagram
 <img width="879" height="390" alt="aesd_final_img1" src="https://github.com/user-attachments/assets/07325821-aa1c-4d8b-9981-048ea3fdf6f2" />
 
 ## 3. Hardware Platform Selected
