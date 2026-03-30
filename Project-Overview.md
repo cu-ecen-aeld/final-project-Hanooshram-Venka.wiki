@@ -1,7 +1,7 @@
 # Project Overview: Embedded Linux Audio Playback Processor
 
 ## 1. Project Goals and Motivation
-To build an embedded Linux audio appliance using a Raspberry Pi. The system reads local WAV files and performs low-latency digital signal processing (DSP) during playback, allowing musicians to alter pitch, tempo, and loop points in real-time.
+To build an embedded Linux audio application using a Raspberry Pi. The system reads local WAV files and performs low-latency digital signal processing (DSP) during playback, allowing musicians to alter pitch, tempo, and loop points in real-time.
 
 ### System Architecture Diagram
 *(Note to self: Embed draw.io diagram here showing: Laptop [Control Client] -> Network Socket -> Raspberry Pi [Background Audio Service] -> ALSA Buffer -> USB Audio Dongle -> Speakers)*
