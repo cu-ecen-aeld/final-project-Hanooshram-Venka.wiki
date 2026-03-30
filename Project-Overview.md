@@ -4,12 +4,15 @@
 To build an embedded Linux audio application using a Raspberry Pi. The system reads local WAV files and performs low-latency digital signal processing (DSP) during playback, allowing musicians to alter pitch, tempo, and loop points in real-time.
 
 ### System Architecture Diagram
-*(Note to self: Embed draw.io diagram here showing: Laptop [Control Client] -> Network Socket -> Raspberry Pi [Background Audio Service] -> ALSA Buffer -> USB Audio Dongle -> Speakers)*
+
 
 ## 2. Target Build System
 * **Buildroot:** Generates the custom OS image, cross-compiles applications, and packages audio subsystems.
+<img width="1758" height="786" alt="aesd_final_img1" src="https://github.com/user-attachments/assets/9a451e58-7ea1-42fe-a4a0-31815a9aac46" />
 
-## 3. Hardware Platform Selected
+## 3. Har
+<img width="1758" height="786" alt="aesd_final_img1" src="https://github.com/user-attachments/assets/7e1baacb-fbee-4b1a-9bae-6296859b06f6" />
+dware Platform Selected
 * Raspberry Pi 4 or 5. 
 * Standard USB Audio Interface / Sound Card dongle.
 * External speakers or headphones.
