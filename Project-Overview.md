@@ -1,4 +1,4 @@
-# Project Overview: Embedded Audio Playback Processor
+# Project Overview: Embedded Linux Audio Playback Processor
 
 ## 1. Project Goals and Motivation
 To build an embedded Linux audio appliance using a Raspberry Pi. The system reads local WAV files and performs low-latency digital signal processing (DSP) during playback, allowing musicians to alter pitch, tempo, and loop points in real-time.
@@ -15,9 +15,9 @@ To build an embedded Linux audio appliance using a Raspberry Pi. The system read
 * External speakers or headphones.
 
 ## 4. Open Source Projects Intended for Use
-* **ALSA (`alsa-lib`):** The core Linux subsystem for hardware audio playback.
-* **`libsndfile`:** C library for safely parsing and extracting raw PCM data from `.wav` files.
-* **`SoundTouch`:** C++ library for processing tempo and pitch independently in real-time.
+* **ALSA (`alsa-lib`):** The core Linux subsystem for hardware audio playback. Reference: [ALSA Project](https://www.alsa-project.org/)
+* **`libsndfile`:** C library for safely parsing and extracting raw PCM data from `.wav` files. Reference: [libsndfile GitHub](https://github.com/libsndfile/libsndfile)
+* **`SoundTouch`:** C++ library for processing tempo and pitch independently in real-time. Reference: [SoundTouch Codeberg](https://codeberg.org/soundtouch/soundtouch)
 
 ## 5. Previous Assignment Content Intended for Use
 * **A5/A6 (Sockets):** Reused to create the communication channel between the laptop's control client and the Pi's background service.
@@ -37,8 +37,8 @@ To build an embedded Linux audio appliance using a Raspberry Pi. The system read
 * N/A. No portions of this project are leveraged from other coursework or previous semesters.
 
 ## 9. Source Code Organization
-* **Repository A (Buildroot Hub):** `[https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka]`. Contains the Project Overview Wiki, Agile Board, and Buildroot configuration files.
-* **Repository B (Source Code):** `[https://github.com/cu-ecen-aeld/final-project-madhavsanj]`. Contains the C/C++ source code for the audio service and control client.
+* **Repository A (Buildroot Hub):** [Link to Hanooshram's Repo](https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka). Contains the Project Overview Wiki, Agile Board, and Buildroot configuration files.
+* **Repository B (Source Code):** [Link to Madhav's Repo](https://github.com/cu-ecen-aeld/final-project-madhavsanj). Contains the C/C++ source code for the audio service and control client.
 
 ## 10. Team Members and Roles
 * **Madhav Appanaboyina**: Audio DSP & Hardware Layer. Handles ALSA integration, WAV parsing, SoundTouch integration, and the audio playback thread.
