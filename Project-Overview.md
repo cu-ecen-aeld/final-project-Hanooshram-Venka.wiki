@@ -8,7 +8,7 @@ To build an embedded Linux audio application using a Raspberry Pi. The system re
 
 ## 2. Target Build System
 * **Buildroot:** Generates the custom OS image, cross-compiles applications, and packages audio subsystems.
-<img width="1758" height="786" alt="aesd_final_img1" src="https://github.com/user-attachments/assets/9a451e58-7ea1-42fe-a4a0-31815a9aac46" />
+<img width="879" height="390" alt="aesd_final_img1" src="https://github.com/user-attachments/assets/07325821-aa1c-4d8b-9981-048ea3fdf6f2" />
 
 ## 3. Hardware Platform Selected
 * Raspberry Pi 4 or 5. 
