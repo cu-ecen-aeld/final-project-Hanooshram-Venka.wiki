@@ -47,7 +47,7 @@ To build an embedded Linux audio application using a Raspberry Pi. The system re
 
 ## 10. Team Members and Roles
 * **Madhav Appanaboyina**: Handles ALSA integration, WAV parsing, SoundTouch integration and the TCP CLient Dashboard Design, Circular Buffer Integration
-* **Hanooshram Venkateswaran**: Systems Layer. Handles socket architecture, Multithreading synchronization, Buildroot packaging, Loop logic functionality, system validation
+* **Hanooshram Venkateswaran**: Handles socket architecture, Multithreading synchronization, Buildroot packaging, Loop logic functionality, system validation and building the Command Parser with Inter-Process Communication.
 
 ## 11. Project Schedule
 * [Link to the shared Schedule Page](https://github.com/users/Hanooshram-Venka/projects/1)
