@@ -16,7 +16,7 @@ The video demonstrates:
 ## Challenges
 My most difficult challenges when implementing this project were:
 
-* **IPC Pipeline Synchronization:** Designing the Producer, Consumer, and Control threads to run simultaneously without stepping on each other. We had to implement short-lived Mutex locks (creating local variable copies) to ensure the TCP socket could update DSP parameters without blocking the real-time audio buffer.
+* **Command Parser Design:** The parser had to be flexible to handle commands with no arguments (quit), one argument (tempo 1.5), or two arguments (loop 10.0 20.0), all from the same incoming text buffer. If the code read these variables blindly, that the user didn't send, it could inject garbage memory into the DSP engine. I had to build an sscanf parameter counter (parsed_args) and pair it with relational bounds checking to ensure that the data was safe before the mutex was ever locked.
 
 * **Frame logic for looping:** We had to write logic that dynamically shrinks the amount of audio read from the file to stop perfectly at "Point B". This ensures the listener does not accidentally hear a split-second of audio past the loop boundary before the track rewinds to "Point A".
 
