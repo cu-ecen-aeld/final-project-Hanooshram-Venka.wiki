@@ -25,8 +25,8 @@ My most difficult challenges when implementing this project were:
 The most important topics I learned from this project were:
 * **Threads vs. Processes for Shared Memory:** For Issue #4 earlier in the project, I built the network listener as a standalone background process (a forking daemon). Over the course of the project, I learned that switching to a POSIX Thread inside the main application was a better architectural choice. Threads share memory, which made updating live audio settings more simple compared to passing data between two completely separate programs.
 
-**Structured OS Builds:** By relying on the `base_external` folder structure, I learned how to keep the custom project code separate from the Buildroot source code, making the project clean, organized, and easily reproducible for other users/developers.
+* **Structured OS Builds:** By relying on the `base_external` folder structure, I learned how to keep the custom project code separate from the Buildroot source code, making the project clean, organized, and easily reproducible for other users/developers.
 Additionally, I learned to how to make submodules and point the repository to a different location, thereby reducing the resource overload in the parent repository.
 
-**Graceful Shutdown Process:** I learned the importance of writing signal handlers to catch hardware interrupts like `Ctrl+C`. This ensures the ALSA audio hardware shuts down cleanly and releases the speakers, instead of locking up the system driver.
+* **Graceful Shutdown Process:** I learned the importance of writing signal handlers to catch hardware interrupts like `Ctrl+C`. This ensures the ALSA audio hardware shuts down cleanly and releases the speakers, instead of locking up the system driver.
 
