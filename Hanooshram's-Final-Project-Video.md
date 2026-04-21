@@ -1,0 +1,26 @@
+# Hanooshram's Final Project Video
+
+## Overview
+This page provides an overview of Hanooshram Venkateswaran's contributions to the AESD Final Project: Audio Playback Processor. My primary focus was building the custom Buildroot OS environment, designing the core multi-threaded audio pipeline, and implementing the gapless A-to-B audio looping logic along with bounds checking for all the parameters involved.
+
+## Video Outline
+See <TODO: insert link to video>
+
+The video demonstrates:
+* Setup of the custom Buildroot Linux environment and flashing the image to the Raspberry Pi.
+
+* Connection to the audio server using a TCP socket over Port 9000, passing control commands to the ssh'd server.
+
+* Demonstration of the A-to-B looping feature and real-time bounds checking for all of the Audio Parameters.
+
+## Challenges
+My most difficult challenges when implementing this project were:
+
+* **IPC Pipeline Synchronization:** Designing the Producer, Consumer, and Control threads to run simultaneously without stepping on each other. We had to implement short-lived Mutex locks (creating local variable copies) to ensure the TCP socket could update DSP parameters without blocking the real-time audio buffer.
+
+* **Frame logic for looping:** We had to write logic that dynamically shrinks the amount of audio read from the file to stop perfectly at "Point B". This ensures the listener does not accidentally hear a split-second of audio past the loop boundary before the track rewinds to "Point A".
+
+
+## Lessons Learned
+The most important topics I learned from this project were:
+* **Threads vs. Processes for Shared Memory:** For Issue #4 earlier in the project, I built the network listener as a standalone background process (a forking daemon). Over the course of the project, I learned that switching to a POSIX Thread inside the main application was a better architectural choice. Threads share memory, which made updating live audio settings more simple compared to passing data between two completely separate programs.
