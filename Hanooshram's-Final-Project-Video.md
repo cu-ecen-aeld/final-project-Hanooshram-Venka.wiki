@@ -1,10 +1,10 @@
 # Hanooshram's Final Project Video
 
 ## Overview
-This page provides an overview of Hanooshram Venkateswaran's contributions to the AESD Final Project: Audio Playback Processor. My primary focus was building the custom Buildroot OS environment, designing the core multi-threaded audio pipeline, and implementing the gapless A-to-B audio looping logic along with bounds checking for all the parameters involved.
+This page provides an overview of Hanooshram Venkateswaran's contributions to the AESD Final Project: Audio Playback Processor. My primary focus was building the custom Buildroot OS environment, designing the core multi-threaded audio pipeline for command parsing and implementing the gapless A-to-B audio looping logic along with bounds checking for all the parameters involved.
 
 ## Video Outline
-See <TODO: insert link to video>
+See [Hanooshram's Demo Video on Google Drive](https://drive.google.com/file/d/1Uz8-WnbL5Uo3fbr8GepRKOJwePTmWMFu/view?usp=sharing)
 
 The video demonstrates:
 * Setup of the custom Buildroot Linux environment and flashing the image to the Raspberry Pi.
