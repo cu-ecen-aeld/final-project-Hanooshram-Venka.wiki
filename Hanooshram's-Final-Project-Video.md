@@ -7,9 +7,9 @@ This page provides an overview of Hanooshram Venkateswaran's contributions to th
 See [Hanooshram's Demo Video on Google Drive](https://drive.google.com/file/d/1Uz8-WnbL5Uo3fbr8GepRKOJwePTmWMFu/view?usp=sharing)
 
 The video demonstrates:
-* Setup of the custom Buildroot Linux environment and flashing the image to the Raspberry Pi.
+* Setup of the custom Buildroot Linux environment and flashing the image to the Raspberry Pi, Buildroot architecture.
 
-* Connection to the audio server using a TCP socket over Port 9000, passing control commands to the ssh'd server.
+* Command parser code functionality, looping logic code briefly explained, and the Control thread code that explains how connections to the audio server using a TCP socket over Port 9000 is done.
 
 * Demonstration of the A-to-B looping feature and real-time bounds checking for all of the Audio Parameters.
 
