@@ -4,7 +4,7 @@ This guide outlines the complete pipeline for configuring a Raspberry Pi 4B to h
 
 > **Note:** This guide was developed based on our own project's implementation. We hope it serves as a valuable foundation for your own embedded audio processing projects using Buildroot and ALSA!
 
-Whether one is building a multithreaded audio engine or a simple playback device, these steps will help in ensuring proper hardware and software linkage.
+Whether one is building an audio processing engine or a simple playback device, these steps will help in ensuring proper hardware and software linkage.
 
 ## 1. The Audio Library Stack
 To build a functional audio processor, we need three layers of software. We configure Buildroot to automatically compile these into our OS:
@@ -13,7 +13,7 @@ To build a functional audio processor, we need three layers of software. We conf
 
 * **SoundTouch (The DSP Engine):** This is an open-source C++ library for processing audio. It takes the raw frames provided by `libsndfile` and applies real-time Digital Signal Processing (like altering tempo or pitch) without artifacts.
 
-* **ALSA (The Hardware Interface):** The Advanced Linux Sound Architecture. This is the Linux kernel framework that talks a hardware interface, like a USB audio dongle or speaker. Our application writes the final, processed frames directly to the ALSA PCM(Pulse Code Modulation) driver.
+* **ALSA (The Hardware Interface):** The Advanced Linux Sound Architecture. This is the Linux kernel framework that talks to a hardware interface, like a USB audio dongle or speaker. Our application writes the final, processed frames directly to the ALSA PCM(Pulse Code Modulation) driver.
 
 ## 2. Configuring Buildroot for Audio
 To include these libraries in your custom OS, navigate to your Buildroot directory and run:
@@ -49,9 +49,9 @@ aplay -l
 This lists all playback hardware devices. You should see your USB sound card listed here (e.g., `card 3: Device [USB Audio Device]`).
 
 **Step 2: Test the ALSA Driver with a Sine Wave**
-Before running the custom C++ application (or any audio based code application that you have), verify that ALSA can successfully drive the speakers. Please use the `speaker-test` utility:
+- Before running the custom C++ application (or any audio based code application that you have), verify that ALSA can successfully drive the speakers. Please use the `speaker-test` utility:
 ```bash
-speaker-test -D plughw:3,0 -c 1 -t sine -f 440
+- speaker-test -D plughw:3,0 -c 1 -t sine -f 440
 ```
 *(Note: Replace `3,0` with the card and device number output by `aplay -l`).*
 If the hardware and kernel are configured correctly, this command will bypass your custom code and play a continuous 440 Hz 'A' note directly through the connected speakers. 
