@@ -49,7 +49,9 @@ aplay -l
 This lists all playback hardware devices. You should see your USB sound card listed here (e.g., `card 3: Device [USB Audio Device]`).
 
 **Step 2: Test the ALSA Driver with a Sine Wave**
-- Before running the custom C++ application (or any audio based code application that you have), verify that ALSA can successfully drive the speakers. Please use the `speaker-test` utility:
+```bash
+- Before running the custom C++ application (or any audio based code application that you will be writing), verify that ALSA can successfully drive the speakers. Please use the `speaker-test` utility:
+```
 ```bash
 - speaker-test -D plughw:3,0 -c 1 -t sine -f 440
 ```
