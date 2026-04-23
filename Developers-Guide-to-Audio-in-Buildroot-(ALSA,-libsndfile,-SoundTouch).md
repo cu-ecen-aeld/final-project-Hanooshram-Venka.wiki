@@ -42,16 +42,15 @@ Save, exit, and compile your system using `make`.
 Once you flash the Buildroot OS to your SD card (`sudo dd if=output/images/sdcard.img of=/dev/sda bs=4M status=progress` - Note, this is what we had done in our project setup, the physical storage drive will most likely vary in your hardware setup) and boot your Raspberry Pi, to need to verify the ALSA hardware pipeline.
 
 **Step 1: Verify the Hardware is Detected**
-SSH into your Raspberry Pi and run:
-```bash
+- SSH into your Raspberry Pi and run:
 aplay -l
-```
+
 This lists all playback hardware devices. You should see your USB sound card listed here (e.g., `card 3: Device [USB Audio Device]`).
 
 **Step 2: Test the ALSA Driver with a Sine Wave**
-```bash
+
 - Before running the custom C++ application (or any audio based code application that you will be writing), verify that ALSA can successfully drive the speakers. Please use the `speaker-test` utility:
-```
+
 ```bash
 - speaker-test -D plughw:3,0 -c 1 -t sine -f 440
 ```
