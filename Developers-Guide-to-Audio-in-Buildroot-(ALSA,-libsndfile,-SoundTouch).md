@@ -69,7 +69,7 @@ With the OS correctly configured, your application can now integrate these tools
 
 ## 2. I2S Sound Buildroot Configuration
 
-This section will help in integrating audio playback on Buildroot. 
+While Section 1 covers USB-based audio interfaces, this section deals with configuring Buildroot for I2S (Inter-IC Sound) audio playback. This involves enabling specific device tree overlays and kernel modules to communicate directly with hardware DACs via the board's GPIO pins.
 
 ### Configuring and Building
 If using a Raspberry Pi 3B+ please modify your config.txt to ensure these changes are included.  Other hardware platforms are likely to use similar settings.
