@@ -65,7 +65,7 @@ With the OS correctly configured, your application can now integrate these tools
 
 ## 6. I2S Sound Buildroot Configuration
 
-Details:
+## Details:
 This wiki link will help in integrating audio playback on Buildroot.
 
 # References:
