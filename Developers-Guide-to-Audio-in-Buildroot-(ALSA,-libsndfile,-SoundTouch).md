@@ -67,7 +67,7 @@ With the OS correctly configured, your application can now integrate these tools
 ### References:
 https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka/commit/b28b0b2b675aea628d37a6d8b6acf72b3e913b72 --> code that integrates the above tools.
 
-# 6. I2S Sound Buildroot Configuration
+# I2S Sound Buildroot Configuration
 
 ## Details:
 This section will help in integrating audio playback on Buildroot.
