@@ -68,12 +68,12 @@ With the OS correctly configured, your application can now integrate these tools
 ### Details:
 This wiki link will help in integrating audio playback on Buildroot.
 
-## References:
+### References:
 https://github.com/cu-ecen-aeld/final-project-sachininja/tree/i2s-buildroot --> Buildroot commit. \
 https://github.com/cu-ecen-aeld/final-project-dash6424 --> i2s package for buildroot. \
 https://bytesnbits.co.uk/raspberry-pi-i2s-sound-output/  --> Details related to i2s, required packages and drivers.
 
-## Configuring and Building
+### Configuring and Building
 
 If using a Raspberry Pi 3B+ please modify your config.txt to ensure these changes are included.  Other hardware platforms are likely to use similar settings.
 ```
@@ -131,7 +131,7 @@ https://github.com/sachininja/final-project-SachinMathad/wiki/Project-Overview
 
 6. Clean build the buildroot image and flash it on rpi
 
-## Validation
+### Validation
 
 1. Verify that the audio soundcard is loaded in rpi by running aplay -L command. It should output as shown below:
 
