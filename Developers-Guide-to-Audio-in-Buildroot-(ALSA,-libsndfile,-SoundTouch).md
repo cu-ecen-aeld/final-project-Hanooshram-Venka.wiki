@@ -63,12 +63,12 @@ With the OS correctly configured, your application can now integrate these tools
 2. Pass that data into the **SoundTouch** object to apply tempo or pitch shifts.
 3. Push the processed data directly to the speaker using `snd_pcm_writei()` from the **ALSA** library.
 
-## 6. I2S Sound Buildroot Configuration
+# 6. I2S Sound Buildroot Configuration
 
-### Details:
+## Details:
 This wiki link will help in integrating audio playback on Buildroot.
 
-### References:
+## References:
 https://github.com/cu-ecen-aeld/final-project-sachininja/tree/i2s-buildroot --> Buildroot commit. \
 https://github.com/cu-ecen-aeld/final-project-dash6424 --> i2s package for buildroot. \
 https://bytesnbits.co.uk/raspberry-pi-i2s-sound-output/  --> Details related to i2s, required packages and drivers.
@@ -131,7 +131,7 @@ https://github.com/sachininja/final-project-SachinMathad/wiki/Project-Overview
 
 6. Clean build the buildroot image and flash it on rpi
 
-### Validation
+## Validation
 
 1. Verify that the audio soundcard is loaded in rpi by running aplay -L command. It should output as shown below:
 
