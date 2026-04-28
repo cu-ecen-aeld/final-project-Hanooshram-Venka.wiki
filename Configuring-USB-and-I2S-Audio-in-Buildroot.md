@@ -8,8 +8,8 @@ This guide outlines the complete pipeline for configuring a Raspberry Pi to hand
 > **Note:** This section was developed based on our own [project's implementation](https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka/wiki/Project-Overview) - Embedded Linux Audio Playback Processor. We hope it serves as a valuable foundation for your own embedded audio processing projects using Buildroot and ALSA!
 
 ### References
-[Project overview page](https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka/wiki/Project-Overview)
-[Project home page](https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka)
+Project overview page - [link](https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka/wiki/Project-Overview)
+Project home page - [link](https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka)
 
 ### The Audio Library Stack
 To build a functional audio processor, we need three layers of software. 
