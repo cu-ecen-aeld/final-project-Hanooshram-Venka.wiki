@@ -39,7 +39,7 @@ Navigate to the following path and press the Spacebar until it shows an asterisk
 Save, exit, and compile your system using `make`.
 
 ## 4. Hardware Verification & ALSA Commands
-Once you flash the Buildroot OS to your SD card (`sudo dd if=output/images/sdcard.img of=/dev/sda bs=4M status=progress` - Note, this is what we had done in our project setup, the physical storage drive will most likely vary in your hardware setup) and boot your Raspberry Pi, to need to verify the ALSA hardware pipeline.
+Once you flash the Buildroot OS to your SD card and boot your Raspberry Pi, to need to verify the ALSA hardware pipeline.
 
 **Step 1: Verify the Hardware is Detected**
 - SSH into your Raspberry Pi and run:
