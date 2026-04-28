@@ -1,4 +1,4 @@
-# Configuring USB and I2S Audio in Buildroot
+
 
 ##
 This guide outlines the complete pipeline for configuring a Raspberry Pi to handle audio processing using either USB or I2S hardware interfaces. Whether one is building a complex audio processing engine or a simple playback device, these steps will help ensure proper hardware and software linkage for your chosen audio output. 
