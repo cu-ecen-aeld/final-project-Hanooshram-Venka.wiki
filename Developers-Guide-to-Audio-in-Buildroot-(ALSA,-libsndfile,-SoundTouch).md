@@ -6,6 +6,9 @@ This guide outlines the complete pipeline for configuring a Raspberry Pi 4B to h
 
 Whether one is building an audio processing engine or a simple playback device, these steps will help in ensuring proper hardware and software linkage.
 
+## References:
+ --> Buildroot commit.
+
 ## 1. The Audio Library Stack
 To build a functional audio processor, we need three layers of software. We configure Buildroot to automatically compile these into our OS:
 
@@ -58,6 +61,10 @@ This lists all playback hardware devices. You should see your USB sound card lis
 If the hardware and kernel are configured correctly, this command will bypass your custom code and play a continuous 440 Hz 'A' note directly through the connected speakers. 
 
 ## 5. Connecting the Pipeline in Code
+
+### References:
+https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka/commit/b28b0b2b675aea628d37a6d8b6acf72b3e913b72 --> Buildroot commit.
+
 With the OS correctly configured, your application can now integrate these tools:
 1. Use `sf_readf_short()` from **libsndfile** to pull data from a file.
 2. Pass that data into the **SoundTouch** object to apply tempo or pitch shifts.
@@ -66,7 +73,7 @@ With the OS correctly configured, your application can now integrate these tools
 # 6. I2S Sound Buildroot Configuration
 
 ## Details:
-This wiki link will help in integrating audio playback on Buildroot.
+This section will help in integrating audio playback on Buildroot.
 
 ## References:
 https://github.com/cu-ecen-aeld/final-project-sachininja/tree/i2s-buildroot --> Buildroot commit. \
