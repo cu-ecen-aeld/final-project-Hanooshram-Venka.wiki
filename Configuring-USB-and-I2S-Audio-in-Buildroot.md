@@ -5,7 +5,7 @@ This guide outlines the complete pipeline for configuring a Raspberry Pi to hand
 
 ## 1. USB Audio Configuration
 
-> **Note:** This section was developed based on our own [project's implementation](https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka/wiki/Project-Overview) - Embedded Linux Audio Playback Processor. We hope it serves as a valuable foundation for your own embedded audio processing projects using Buildroot and ALSA!
+> **Note:** This section was developed based on this [project's implementation](https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka/wiki/Project-Overview) - Embedded Linux Audio Playback Processor. We hope it serves as a valuable foundation for your own embedded audio processing projects using Buildroot and ALSA!
 
 ### References
 * Project overview page - [link](https://github.com/cu-ecen-aeld/final-project-Hanooshram-Venka/wiki/Project-Overview)
